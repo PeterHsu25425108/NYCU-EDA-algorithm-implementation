@@ -1,0 +1,11 @@
+input:
+cut size = 1
+time = 0
+
+input2:
+cut size = 418
+time = 1.16
+
+input3:
+cut size = 6729
+time = 13.68
